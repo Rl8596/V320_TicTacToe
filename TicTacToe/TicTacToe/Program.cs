@@ -4,7 +4,9 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            Board board = new Board();
+            var mark5 = board.GetCell(5);
+            Console.WriteLine(mark5);
         }
     }
 }

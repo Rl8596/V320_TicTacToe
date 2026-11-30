@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace TicTacToe
 {
-    internal class ConsoleView
+    public class ConsoleView
     {
     }
 }
