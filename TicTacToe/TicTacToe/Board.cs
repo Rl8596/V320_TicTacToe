@@ -20,11 +20,13 @@ namespace TicTacToe
 
         public bool TryPlaceMark(int cell, Mark mark)
         {
-            // 1. Prüfung ob vell zwischen 1-9 wenn nein return false
+            // 1. Prüfung ob cell zwischen 1-9 wenn nein return false
+            if (cell <= 0 || cell > 9) {
+            return false;
             // 2. Prüfung ob mark X oder O wenn nein return false
             // 3. Prüfung ob cell Empty wenn nein return false
             // Andererfalls gewünschte Mar4k setzten und return
-            return false;
+
         }
     }
 }
