@@ -18,15 +18,33 @@ namespace TicTacToe
             return cells[cell -1];
         }
 
+
         public bool TryPlaceMark(int cell, Mark mark)
         {
-            // 1. Prüfung ob cell zwischen 1-9 wenn nein return false
-            if (cell <= 0 || cell > 9) {
-            return false;
-            // 2. Prüfung ob mark X oder O wenn nein return false
-            // 3. Prüfung ob cell Empty wenn nein return false
-            // Andererfalls gewünschte Mar4k setzten und return
+            // 1. Prüfung ob cell zwischen 1-9, wenn nein return false
+            if (cell < 1 || cell > 9)
+            {
+                return false;
+            }
 
+            // 2. Prüfung ob mark X oder O, wenn nein return false
+            if (mark != Mark.X && mark != Mark.O)
+            {
+                return false;
+            }
+
+            // 3. Prüfung ob cell Empty, wenn nein return false
+            int index = cell - 1;
+            if (cells[index] != Mark.Empty)
+            {
+                return false;
+            }
+
+            // Anderenfalls gewünschte Mark setzen und return true
+            cells[index] = mark;
+            return true;
         }
+
     }
+    
 }
