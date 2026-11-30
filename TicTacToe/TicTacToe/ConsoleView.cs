@@ -8,5 +8,20 @@ namespace TicTacToe
 {
     public class ConsoleView
     {
+        public void Draw(Board board)
+        {
+            Console.WriteLine(@"
++-----+-----+-----+
+|  1  |  2  |  3  |
+|     |     |     |
++-----+-----+-----+
+|  4  |  5  |  6  |
+|     |     |     |
++-----+-----+-----+
+|  7  |  8  |  9  |
+|     |     |     |
++-----+-----+-----+");
+        }
+    }
     }
 }

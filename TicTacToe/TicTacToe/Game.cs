@@ -8,5 +8,11 @@ namespace TicTacToe
 {
     public class Game
     {
+        private readonly Board board = new Board();
+        private readonly ConsoleView view = new ConsoleView();
+        public void Start() {
+            // Board zeichnen
+            view.Draw(board);
+        }
     }
 }
